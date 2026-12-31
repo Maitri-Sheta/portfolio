@@ -1,0 +1,1 @@
+export default [{files:['src/**/*.{js,jsx}'],languageOptions:{parserOptions:{ecmaFeatures:{jsx:true}},globals:{document:'readonly',window:'readonly',IntersectionObserver:'readonly',requestAnimationFrame:'readonly'}},rules:{'no-undef':'error','no-dupe-keys':'error','no-unreachable':'error','no-constant-condition':'error','no-redeclare':'error'}}]
