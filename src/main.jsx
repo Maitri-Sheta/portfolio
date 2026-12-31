@@ -2,6 +2,7 @@ import React,{useState,useEffect} from 'react'
 import {createRoot} from 'react-dom/client'
 import {LuArrowUpRight,LuDownload,LuMail,LuMenu,LuX,LuMoon,LuSun,LuBadgeCheck,LuTrophy,LuGraduationCap,LuArrowUp,LuChevronDown,LuBriefcaseBusiness} from 'react-icons/lu'
 import Knot from './Knot'
+
 import {skills,projects,profiles,certificates} from './data'
 import './style.css'
 
