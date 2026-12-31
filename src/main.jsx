@@ -1,6 +1,6 @@
 import React,{useState,useEffect} from 'react'
 import {createRoot} from 'react-dom/client'
-import {LuArrowUpRight,LuDownload,LuMail,LuMenu,LuX,LuMoon,LuSun,LuBadgeCheck,LuTrophy,LuGraduationCap,LuPhone,LuArrowUp,LuChevronDown,LuBriefcaseBusiness} from 'react-icons/lu'
+import {LuArrowUpRight,LuDownload,LuMail,LuMenu,LuX,LuMoon,LuSun,LuBadgeCheck,LuTrophy,LuGraduationCap,LuArrowUp,LuChevronDown,LuBriefcaseBusiness} from 'react-icons/lu'
 import Knot from './Knot'
 import {skills,projects,profiles,certificates} from './data'
 import './style.css'
@@ -70,7 +70,7 @@ function Credentials(){
 }
 function Contact(){
  return <><Section id="contact" title="Contact Me"><p>I’m open to internships and entry-level software engineering roles.</p>
- <div className="actions"><a className="btn primary" href={'mailto:'+email}><LuMail/>{email}</a><a className="btn" href="tel:+919106805621"><LuPhone/>+91 9106805621</a></div><Socials/></Section>
+ <div className="actions"><a className="btn primary" href={'mailto:'+email}><LuMail/>{email}</a></div><Socials/></Section>
  <footer className="wrap"><a className="top" href="#home" aria-label="Back to top"><LuArrowUp/></a><h3>Maitri Sheta</h3><p>{headline}</p><a href={'mailto:'+email}>{email}</a><Socials/><div className="quick"><Links/></div>© {new Date().getFullYear()} Maitri Sheta. All rights reserved.</footer></>
 }
 function App(){
